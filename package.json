@@ -13,9 +13,12 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "axios": "^0.16.2",
+    "axios": "^1.14.0",
     "chai": "^4.0.2",
-    "mocha": "^3.5.0",
-    "nightmare": "^3.0.1"
+    "mocha": "^11.3.0",
+    "nightmare": "^2.0.9"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }
